@@ -1,0 +1,11 @@
+{
+  "name": "የሀላባ ክርስቲያኖች ህብረት",
+  "short_name": "ሀላባ ክርስቲያኖች",
+  "description": "Halaba Christians Fellowship",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f7f4",
+  "theme_color": "#086846",
+  "orientation": "portrait"
+}
